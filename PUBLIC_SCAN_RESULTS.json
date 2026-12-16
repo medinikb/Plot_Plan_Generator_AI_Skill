@@ -1,0 +1,8 @@
+{
+  "files": 129,
+  "dxf_files": 3,
+  "external_identifier_count": 23,
+  "status": "NO_MATCHES",
+  "findings": [],
+  "limitations": "Limited literal/regex and DXF database/selected-header checks; no guarantee of confidentiality, IP rights, statutory compliance or hidden/encoded data absence."
+}
