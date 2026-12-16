@@ -1,0 +1,19 @@
+{
+  "status": "HOLD",
+  "errors": [],
+  "holds": [
+    "Independent full-sheet visual review required: dimension blocks, line/text intersections, title block fit, plot driver and font substitution"
+  ],
+  "text_entities": 57,
+  "native_dimensions": 1,
+  "potential_text_overlaps": [],
+  "paper_text_line_audit": {
+    "text_entities_checked": 51,
+    "line_segments_checked": 45,
+    "minimum_clearance_mm": 0.5,
+    "collisions": [],
+    "unavailable_bounds": []
+  },
+  "dxf_database_errors": 0,
+  "dimension_measurement_mm": 8000.0
+}

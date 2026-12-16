@@ -1,0 +1,93 @@
+[
+  {
+    "edition": "June 2025",
+    "reviewed_location": "PDF pp8,13,21,23\u201326; printed pp1,6,14,16\u201319",
+    "use": "Selected T1 cross-checks and fire-station fallback",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-118"
+  },
+  {
+    "edition": "August 2026",
+    "reviewed_location": "PDF pp23\u201326; printed pp14\u201317",
+    "use": "Selected Table I cells; Table II and special notes HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-144"
+  },
+  {
+    "edition": "September 2021",
+    "reviewed_location": "PDF pp12\u201313; printed pp4\u20135",
+    "use": "Mound edge, MSV/ROV, road enclosure; remaining access HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-150"
+  },
+  {
+    "edition": "January 2015",
+    "reviewed_location": "Cover and inherited clauses/tables 1\u20134 pp20\u201325",
+    "use": "Retain inherited 244 rule engine; independent complete verification pending",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-244"
+  },
+  {
+    "edition": "October 2013",
+    "reviewed_location": "PDF p14; printed p6",
+    "use": "Hazardous area discipline HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-113"
+  },
+  {
+    "edition": "March 2022 errata",
+    "reviewed_location": "PDF p16; printed p7",
+    "use": "Refinery firewater discipline HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-116"
+  },
+  {
+    "edition": "March 2022 errata",
+    "reviewed_location": "PDF p15; printed p6",
+    "use": "Terminal fire protection discipline HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-117"
+  },
+  {
+    "edition": "August 2026 amendment",
+    "reviewed_location": "Cover; PDF p41 printed p33",
+    "use": "Pipeline route/ROW discipline HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-STD-141"
+  },
+  {
+    "edition": "August 2019",
+    "reviewed_location": "Cover; PDF p17 printed p10",
+    "use": "Transport safety discipline HOLD",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "OISD-RP-157"
+  },
+  {
+    "edition": "Supplied edition",
+    "reviewed_location": "PDF p47, chapter 3",
+    "use": "Line and lettering/dimension guidance",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "Engineering Drawing, N. D. Bhatt"
+  },
+  {
+    "edition": "1993",
+    "reviewed_location": "PDF pp39\u201343,45\u201350; printed pp21\u201325,27\u201332",
+    "use": "Visual inspection of scanned pages; engineering methodology",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "Process Plant Layout and Piping Design, Bausbacher and Hunt"
+  },
+  {
+    "edition": "Supplied edition",
+    "reviewed_location": "PDF p214, ch9; ch10 printed pp217\u2013218",
+    "use": "Coordinates and engineering arrangement guidance",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "Pipe Drafting and Design"
+  },
+  {
+    "edition": "Supplied edition",
+    "reviewed_location": "PDF pp529\u2013531; printed pp506\u2013508",
+    "use": "Dimension arrangement guidance",
+    "scope": "Selected engineering reference; obtain an authorized controlled copy. No source document included.",
+    "source": "Technical Drawing with Engineering Graphics, Giesecke et al."
+  }
+]
